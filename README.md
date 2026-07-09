@@ -18,15 +18,11 @@ ThingsBoard Community Edition. Эмулятор на Python генерирует
 
 ## Структура репозитория
 
-├── docker-compose.yml    — конфигурация ThingsBoard + PostgreSQL
-|
-├── emulator.py           — эмулятор телеметрии ПВУ
-|
-├── requirements.txt      — зависимости Python
-|
-├── media/                — скриншоты дашборда
-|
-└── README.md
++ docker-compose.yml    — конфигурация ThingsBoard + PostgreSQL
++ emulator.py           — эмулятор телеметрии ПВУ
++ requirements.txt      — зависимости Python
++ media/                — скриншоты дашборда
++ README.md
 
 ## Запуск
 
